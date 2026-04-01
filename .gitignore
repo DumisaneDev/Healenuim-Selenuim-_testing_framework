@@ -1,0 +1,24 @@
+# Maven Build
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Screenshots (Test artifacts)
+screenshots/
+src/test/resources/Screenshots/*.jpeg
+src/test/resources/Screenshots/*.png
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Drivers (Optional: usually better to let WebDriverManager handle these)
+Drivers/
